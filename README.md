@@ -1,10 +1,11 @@
-# 🎙️ Personal Voice Assistant
+[Python projects](https://github.com/satyamkumar68/satyamkumar68/blob/main/LEARNING.md) &nbsp; / &nbsp; Speech interfaces
 
-A modular, offline-first Python voice assistant that listens to your voice commands, understands intent through rule-based matching, and responds with spoken audio.
+# Personal Voice Assistant
 
----
+Review [the available commands](commands.md) before enabling the microphone. [Speech recognition](listener.py) uses Google and requires a connection. Speech output can run locally with pyttsx3.
 
-## ✨ Features
+
+## Features
 
 - **Speech-to-Text** — Captures microphone input via Google Web Speech API
 - **Text-to-Speech** — Responds aloud using pyttsx3 (offline) or gTTS (online)
@@ -16,7 +17,7 @@ A modular, offline-first Python voice assistant that listens to your voice comma
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Personal Voice Assistant/
@@ -31,7 +32,7 @@ Personal Voice Assistant/
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Prerequisites
 
@@ -78,7 +79,7 @@ python main.py --tts gtts
 
 ---
 
-## 🗣️ Supported Commands
+## Supported Commands
 
 | Command | Example |
 |---|---|
@@ -93,7 +94,7 @@ See **[commands.md](commands.md)** for the full list including app aliases.
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
 | Setting | Location | Default |
 |---|---|---|
@@ -105,7 +106,7 @@ See **[commands.md](commands.md)** for the full list including app aliases.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Component | Library |
 |---|---|
@@ -117,6 +118,7 @@ See **[commands.md](commands.md)** for the full list including app aliases.
 
 ---
 
-## 📝 License
+## License
 
 This project is provided as-is for personal and educational use.
+
